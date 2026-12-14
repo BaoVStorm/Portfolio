@@ -2,57 +2,58 @@ export type ProjectData = {
   img: string;
   title: string;
   des: string;
-  href: string;
+  href?: string; // leave empty for private repos – the card then has no "view more" link
 };
 
+// Titles and one-line descriptions match the CV projects (cv-generator master-profile.json → projects).
 export const projectsData: ProjectData[] = [
   {
       img: "assets/projects/bigplant_logo.png",
-      title: "BigPlants - Production App",
-      des: "Team Project - A real-time plant scanner with an integrated LLM chatbot for Q&A. I handled the full app development and AI integration, while my teammate trained the image detection models.",
+      title: "BigPlants - AI Plant Identification (App Store)",
+      des: "Team project - identifies 100 Vietnamese plant species by camera, with an AI chatbot. I built the app, backend and AWS deploy and shipped it to the App Store; basis of 2 co-authored papers.",
       href: "https://big-plants-web-site.vercel.app/"
   },
   {
       img: "assets/projects/Astrolingo.png",
-      title: "Astrolingo - Android App",
-      des: "My personal project - A TOEIC preparation app offering practice tests, a rich vocabulary library, an AI chatbot, and fun mini games to help learners study English easily and effectively.",
+      title: "Astrolingo - TOEIC Learning Platform",
+      des: "Personal project - a TOEIC learning app (Android + web admin) with practice tests, vocabulary, an AI chatbot and mini games; Node.js, Express and MongoDB backend on AWS.",
       href: "https://github.com/BaoVStorm/Astrolingo"
   },
   {
-      img: "https://raw.githubusercontent.com/BaoVStorm/King_The_Lost/refs/heads/VStorm/KingTheLost_logo_tran.png",
-      title: "King The Lost - Game App",
-      des: "My personal project - KING The Lost, is an action-adventure game developed with Unity, where a lost king battles enemies in a dangerous forest while awaiting rescue.",
-      href: "https://github.com/BaoVStorm/King_The_Lost"
+      img: "https://github.com/coconerd/iBeleaf/blob/main/public/images/favicon/plantEcommerce_padding.png?raw=true",
+      title: "iBeleaf - E-commerce Website",
+      des: "Team project with <i>COCONERD</i> - a plant e-commerce site with search and filters, social login and shipping, built with Laravel (PHP), MySQL and REST APIs.",
+      href: "https://github.com/BaoVStorm/iBeleaf2"
+  },
+  {
+      img:  "assets/projects/uit.png",
+      title: "UITeco - University Academic Network",
+      des: "Team project with <i>COCONERD</i> - a Java desktop app where UIT students, teachers and alumni share events and posts and find teammates (Java, Oracle, PL/SQL, Swing).",
+      href: "https://github.com/coconerd/uiteco"
   },
   {
       img: "assets/projects/portfolio.png",
       title: "My Portfolio - Website",
-      des: "My personal project - a website to introduce myself with ReactJS. Additionally, it serves as a platform to showcase my skills and continuously improve them through practice.",
-      href: "https://github.com/BaoVStorm/Portfolio_React"
+      des: "Personal project - this website, built with React, TypeScript and Vite. Its profile data is generated from the same source as my CVs so every channel stays in sync.",
+      href: "https://github.com/BaoVStorm/Portfolio"
   },
   {
-      img: "https://github.com/coconerd/iBeleaf/blob/main/public/images/favicon/plantEcommerce_padding.png?raw=true",
-      title: "iBeleaf - Website",
-      des: "Team project with my homies at <i>COCONERD</i> - an eCommerce website designed to manage and sell plants, featuring a streamlined process and a user-friendly interface for a smooth shopping experience.",
-      href: "https://github.com/coconerd/plant-ecommerce"
-  },
-  {
-      img:  "assets/projects/uit.png",
-      title: "UITeco - Desktop App",
-      des: "Team project with <i>COCONERD</i> - my best team in university. This project is about an app that serves not only as a forum but also as a bridge connecting teachers, alumni, and students.",
-      href: "https://github.com/coconerd/uiteco-swing"
+      img: "https://raw.githubusercontent.com/BaoVStorm/King_The_Lost/refs/heads/VStorm/KingTheLost_logo_tran.png",
+      title: "King The Lost - Game App",
+      des: "Personal project - an action-adventure game made with Unity, where a lost king battles enemies in a dangerous forest while awaiting rescue.",
+      href: "https://github.com/BaoVStorm/King_The_Lost"
   },
   {
       img: "assets/projects/recommendationVideo.png",
       title: "Recommendation Video - BigData",
-      des: "Team 2 people - Built a video recommendation engine using ImageNet data with IDNet and PixelNet models for content analysis and user preference prediction.",
+      des: "Team of 2 - a video recommendation engine using ImageNet data with IDNet and PixelNet models for content analysis and user preference prediction.",
       href: "https://github.com/BaoVStorm/WebDemo_RecommendationVideo"
   },
   {
       img: "assets/projects/datamining_bg.png",
       title: "LessIsMore - DataMining",
-      des: "Team project with <i>COCONERD</i> - this project focused on data mining for tomato pest and disease recognition using the MobileNet model. This lightweight model delivers impressive performance.",
-      href: "https://github.com/coconerd/LessIsMore_Tomato"
+      des: "Team project with <i>COCONERD</i> - data mining for tomato pest and disease recognition with the lightweight MobileNet model.",
+      href: "" // repo coconerd/LessIsMore_Tomato is private
   },
 //   {
 //       img: "assets/projects/attack.png",

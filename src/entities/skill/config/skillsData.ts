@@ -15,27 +15,28 @@ export const skillsData: SkillCategory[] = [
   {
     id: "programming-language",
     title: "programming language",
+    // Same order as the CV "Languages" group (cv-generator master-profile.json → skills).
     skills: [
-      { name: "c, c++", percent: 92 },
-      { name: "html, css", percent: 88 },
-      { name: "javaScript, TypeScript", percent: 83 },
+      { name: "javaScript, TypeScript", percent: 86 },
+      { name: "go", percent: 78 },
       { name: "sql", percent: 86 },
-      { name: "python", percent: 82 },
       { name: "java", percent: 75 },
-      { name: "php", percent: 76 },
-      { name: "C# With Unity - Game Dev", percent: 85 }
+      { name: "python", percent: 82 },
+      { name: "c, c++", percent: 92 },
+      { name: "html, css", percent: 88 }
     ]
   },
   {
     id: "framework",
-    title: "Framework & Library",
+    title: "Framework, Cloud & Tools",
     skills: [
-      { name: "Node.JS", percent: 83 },
-      { name: "React.JS", percent: 80 },
-      { name: "Redux", percent: 75 },
-      { name: "Tailwind CSS", percent: 76 },
-      { name: "JQuery", percent: 87 },
-      { name: "Laravel", percent: 75 }
+      { name: "Node.js, Express, GraphQL", percent: 86 },
+      { name: "React, Vite, Tailwind CSS", percent: 82 },
+      { name: "MySQL, MongoDB, Redis", percent: 82 },
+      { name: "AWS (Lambda, SQS, S3)", percent: 78 },
+      { name: "Docker, Kubernetes (Helm)", percent: 70 },
+      { name: "Jest, Playwright", percent: 78 },
+      { name: "Claude Code, MCP (AI agents)", percent: 88 }
     ]
   },
   {

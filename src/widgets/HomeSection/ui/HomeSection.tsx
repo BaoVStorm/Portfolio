@@ -1,5 +1,6 @@
 import React from "react";
 import { useScrollAnimation } from "@/shared/hooks/useScrollAnimation";
+import { userData } from "@/entities/user/config/userData";
 
 export const HomeSection: React.FC = () => {
   const { ref, isLoaded } = useScrollAnimation(450);
@@ -37,7 +38,7 @@ export const HomeSection: React.FC = () => {
                             <span id="name">Tran Vu Bao</span>.
                         </p>
 <p className={`intro text-intro text-main ${isLoaded ? "load" : ""}`}> a 
-                            <span id="job">Full-Stack Dev</span>
+                            <span id="job">{userData.job}</span>
 {/*  <span id="job">Professional Dev </span>  */}
 </p>
 <div id="animation-job">
@@ -53,7 +54,7 @@ export const HomeSection: React.FC = () => {
 <div className="job_drow10 hightlight-job-color"></div>
 <div className="job_drow11 hightlight-job-color"></div>
 </div>
-<p className={`des text-des text-main ${isLoaded ? "load" : ""}`} id="description">I'm a passionate developer who loves solving complex problems and turning ideas into reality. With expertise in multiple programming languages and a strong focus on innovation, I strive to build efficient and scalable solutions that make an impact.</p>
+<p className={`des text-des text-main ${isLoaded ? "load" : ""}`} id="description">{userData.description}</p>
 <div className={`follow-container ${isLoaded ? "load" : ""}`}>
 <p className="des text-des text-main">Follow Me</p>
 <a className="element-icon" href="https://www.facebook.com/VStorm.TVB" target="_blank" rel="noopener noreferrer" aria-label="Facebook Profile">

@@ -1,19 +1,18 @@
 import React from 'react';
 import { useScrollAnimation } from '@/shared/hooks/useScrollAnimation';
+import { userData } from '@/entities/user/config/userData';
 
 const list_achie = [
   { name: "awards", value: "19" },
-  { name: "xp years", value: "1+" },
-  { name: "projects", value: "14" },
-  { name: "gpa", value: "3.5x" }
+  { name: "xp years", value: "1.5" },
+  { name: "papers", value: "2" },
+  { name: "gpa", value: userData.gpa.replace('/10', '') }
 ];
 
 const title_about = {
-  title: "Passionate Developer & Innovator",
-  content: "I am always looking for ways to optimize and develop software to deliver the best user experience. With over a year of hands-on experience in personal projects and coding competitions, I constantly strive to learn and improve my skills."
+  title: `${userData.job} · ${userData.tagline}`,
+  content: userData.about.slice(1).join(' ')
 };
-
-const url_cv = "https://drive.google.com/file/d/1r6y_HA7CEfGvXZrtEGg5j2vPDdVZyWIo/view?usp=sharing";
 
 export const AboutSection: React.FC = () => {
   const { ref, isLoaded } = useScrollAnimation(450);
@@ -24,24 +23,24 @@ export const AboutSection: React.FC = () => {
         <div className="elementor-spacer-inner space1"></div>
       </div>
       <h1 className="title-section">about</h1>
-      
+
       <div className={`about-info text-main ${isLoaded ? "load" : ""}`}>
         <h3 className="info-title">name</h3>
-        <ul className="info-content"><li>Tran Vu Bao</li></ul>
+        <ul className="info-content"><li>{userData.name}</li></ul>
         <h3 className="info-title">birthday</h3>
         <ul className="info-content"><li>27. 11. 2004.</li></ul>
         <h3 className="info-title">email</h3>
-        <ul className="info-content"><li>tranvubao2004@gmail.com</li></ul>
+        <ul className="info-content"><li>{userData.email}</li></ul>
         <h3 className="info-title">phone</h3>
         <ul className="info-content none-decoration"><li>(+84)915014470</li></ul>
         <h3 className="info-title">location</h3>
-        <ul className="info-content"><li>Viet Nam, Quang Ngai</li></ul>
+        <ul className="info-content"><li>{userData.location}</li></ul>
         <h3 className="info-title">interests</h3>
         <ul className="info-content"><li>Games, Code, Music</li></ul>
         <h3 className="info-title">educate</h3>
         <ul className="info-content">
-          <li>Good Student Certificates (Grade 1-12), </li>
-          <li>GPA: <span id="gpa">{list_achie.find(a => a.name === "gpa")?.value}</span></li>
+          <li>{userData.education}, </li>
+          <li>GPA: <span id="gpa">{userData.gpa}</span></li>
         </ul>
       </div>
 
@@ -62,7 +61,7 @@ export const AboutSection: React.FC = () => {
             <p id="about-des-content">{title_about.content}</p>
           </div>
           <div className={`box-download ${isLoaded ? "load" : ""}`}>
-            <a className="background-main" href={url_cv} id="button-downloadcv" target="_blank" rel="noreferrer">
+            <a className="background-main" href={userData.cvLink} id="button-downloadcv" target="_blank" rel="noreferrer">
               Download My CV
               <i className="fa-solid fa-download"></i>
             </a>
